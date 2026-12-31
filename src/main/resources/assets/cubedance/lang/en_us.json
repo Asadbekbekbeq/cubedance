@@ -1,0 +1,23 @@
+{
+  "screen.cubedance.title": "Choose a Dance",
+  "screen.cubedance.stop": "Stop dancing",
+  "screen.cubedance.volume": "Dance volume: %s%%",
+  "screen.cubedance.camera.on": "Auto camera: ON",
+  "screen.cubedance.camera.off": "Auto camera: OFF",
+  "message.cubedance.local_only": "This server lacks CubeDance: only you can see the dance.",
+  "key.categories.cubedance": "CubeDance",
+  "key.cubedance.menu": "Open dance menu / stop",
+  "key.cubedance.stop": "Stop dancing",
+  "dance.cubedance.gangnam": "Gangnam Style",
+  "key.cubedance.quick.gangnam": "Quick dance: Gangnam Style",
+  "dance.cubedance.take_the_l": "Take the L",
+  "key.cubedance.quick.take_the_l": "Quick dance: Take the L",
+  "dance.cubedance.floss": "Floss",
+  "key.cubedance.quick.floss": "Quick dance: Floss",
+  "dance.cubedance.orange_justice": "Orange Justice",
+  "key.cubedance.quick.orange_justice": "Quick dance: Orange Justice",
+  "dance.cubedance.shuffle": "Electro Shuffle",
+  "key.cubedance.quick.shuffle": "Quick dance: Electro Shuffle",
+  "dance.cubedance.funny": "Funny Default",
+  "key.cubedance.quick.funny": "Quick dance: Funny Default"
+}

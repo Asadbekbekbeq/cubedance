@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.example.cubedance.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "client": ["PlayerEntityModelMixin", "PlayerEntityRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

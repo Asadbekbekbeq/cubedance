@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "cubedance",
+  "version": "${version}",
+  "name": "CubeDance",
+  "description": "Internet-style dances with music, synced in multiplayer.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.cubedance.DanceMod"],
+    "client": ["com.example.cubedance.client.DanceClient"]
+  },
+  "mixins": [{ "config": "cubedance.mixins.json", "environment": "client" }],
+  "depends": { "fabricloader": ">=0.11.0", "fabric": "*", "minecraft": "1.16.5", "java": ">=8" }
+}

@@ -1,0 +1,38 @@
+{
+  "gangnam": {
+    "category": "record",
+    "sounds": [
+      "cubedance:gangnam"
+    ]
+  },
+  "take_the_l": {
+    "category": "record",
+    "sounds": [
+      "cubedance:take_the_l"
+    ]
+  },
+  "floss": {
+    "category": "record",
+    "sounds": [
+      "cubedance:floss"
+    ]
+  },
+  "orange_justice": {
+    "category": "record",
+    "sounds": [
+      "cubedance:orange_justice"
+    ]
+  },
+  "shuffle": {
+    "category": "record",
+    "sounds": [
+      "cubedance:shuffle"
+    ]
+  },
+  "funny": {
+    "category": "record",
+    "sounds": [
+      "cubedance:funny"
+    ]
+  }
+}
